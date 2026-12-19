@@ -1,0 +1,6 @@
+# Caché que Python crea al ejecutar código; se regenera sola.
+__pycache__/
+# Archivo de claves y secretos; nunca debe llegar a GitHub.
+.env
+# No subo tampoco por recomendación
+.venv

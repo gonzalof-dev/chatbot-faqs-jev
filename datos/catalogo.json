@@ -1,0 +1,2632 @@
+[
+  {
+    "code": "OP18-031",
+    "name": "Nico Robin",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[Opponent's Turn] If your Character would be removed from the field by your opponent's effect, you may rest this Character instead.\n[End of Your Turn] Set up to 1 of your {Water Seven} type cards and up to 1 of your DON!! cards as active."
+  },
+  {
+    "code": "OP18-046",
+    "name": "Mr.0 & Ms. All Sunday",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 9,
+    "power": 10000,
+    "ability": "[On Play] Draw 2 cards and give your Leader and all of your Characters up to 2 rested DON!! cards each.\n[On Your Opponent's Attack] You may trash 1 card from your hand: The base power of your Leader with a type including \"Baroque Works\" becomes 7000 during this turn."
+  },
+  {
+    "code": "OP18-084",
+    "name": "Saint Gunko",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] Look at 4 cards from the top of your deck; reveal up to 1 {Holy Knights of God} type card and add it to your hand. Then, trash the rest.\n[Activate: Main] You may rest 4 of your DON!! cards: Play up to 1 {Holy Knights of God} type Character card with a cost of 6 or less from your trash."
+  },
+  {
+    "code": "OP18-034",
+    "name": "Franky",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 6,
+    "power": 7000,
+    "ability": "[On Play] Play up to 1 {The Franky Family} or {Straw Hat Crew} type card with a cost of 5 or less from your hand. Then, if you have a Stage with a cost of 5 or more, rest up to 1 of your opponent's Characters with a cost of 6 or less."
+  },
+  {
+    "code": "OP18-048",
+    "name": "Mr.1 & Miss Doublefinger",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 6,
+    "power": 6000,
+    "ability": "[Rush] (This card can attack on the turn in which it is played.)\n[On Play] Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 5 or less from your hand."
+  },
+  {
+    "code": "OP18-065",
+    "name": "Saint Gunko",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 10,
+    "power": 11000,
+    "ability": "[Blocker]\n[On Play] DON!! 1: Play up to 1 {Celestial Dragons} type Character card with 6000 power or less from your trash."
+  },
+  {
+    "code": "OP18-093",
+    "name": "Sleeptids (...That Terrifies the Children Most!!!)",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 9,
+    "power": 3000,
+    "ability": "Under the rules of this game, you may have any number of this card in your deck.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+  },
+  {
+    "code": "OP18-113",
+    "name": "Rob Lucci",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 8,
+    "power": 10000,
+    "ability": "[On Play]/[On K.O.] Trash up to 1 card from the top of your opponent's Life cards."
+  },
+  {
+    "code": "OP18-100",
+    "name": "Kalifa",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 6,
+    "power": 7000,
+    "ability": "[On Play] Draw 1 card, then add up to 1 card with a type including \"CP\" from your hand to the top or bottom of your Life cards face-up."
+  },
+  {
+    "code": "OP18-083",
+    "name": "Saint Killingham",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Your Turn] [On Play] Play up to 1 [Sleeptids] from your rom your trash.\n[On K.O.] You may trash 2 cards from your hand: Play this Character card from your trash."
+  },
+  {
+    "code": "OP18-096",
+    "name": "I'll Make the Call",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] You may rest 3 of your DON!! cards: Play up to 1 {Holy Knights of God} type Character card with a cost of 6 or less from your trash.\n[Counter] If you have 10 or more cards in your trash, up to 1 of your Leader or Characters gains +4000 power during this battle."
+  },
+  {
+    "code": "OP18-051",
+    "name": "Mr.4 & Miss.Merry Christmas",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 2,
+    "power": 3000,
+    "ability": "[DON!!×1] This Character gains +1000 power.\n[On Play] You may rest 5 of your DON!! cards: Place up to 1 Character with a cost of 6 or less and up to 1 Character with a cost of 5 or less at the bottom of the owner's deck in any order of the owner's choosing."
+  },
+  {
+    "code": "OP18-088",
+    "name": "Saint Sommers",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 6,
+    "power": 6000,
+    "ability": "[Your Turn] [On Play] If you have 6 or more DON!! cards on your field, K.O. up to 1 of your opponent's Characters with a base cost of 4 or less.\n[On K.O.] You may trash 2 cards from your hand: Play this Character card from your trash."
+  },
+  {
+    "code": "OP18-027",
+    "name": "Zoro & Sogeking",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Opponent's Turn] The base power of your active [Monkey.D.Luffy] Leader with 3 or more DON!! cards given becomes 7000.\n[On Play] Set up to 2 of your DON!! cards as active. Then, up to 1 of your opponent's Characters with a cost of 6 or less cannot be rested until the end of your opponent's next End Phase."
+  },
+  {
+    "code": "OP18-119",
+    "name": "Saint Shamrock",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 8,
+    "power": 9000,
+    "ability": "[On K.O.] You may trash 1 card from your hand: Play this Character card from your trash.\n[Activate: Main] [Once Per Turn] If this Character was played on this turn, play up to 1 {Holy Knights of God} type Character card with a cost of 6 or less from your trash."
+  },
+  {
+    "code": "OP18-118",
+    "name": "Monkey.D.Luffy",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 9,
+    "power": 10000,
+    "ability": "[On Play] Set up to 3 of your DON!! cards as active. Then, up to 1 of your opponent's Characters cannot be rested until the end of your opponent's next End Phase.\n[End of Your Turn] Set up to 1 of your {Water Seven} type cards as active."
+  },
+  {
+    "code": "OP18-064",
+    "name": "Saint Killingham",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Your Turn] [On Play] DON!! 1: Up to 1 of your opponent's Characters with 7000 base power or less and up to 1 of your opponent's Characters with 5000 base power or less cannot attack until the end of your opponent's next End Phase.\n[On K.O.] DON!! 1: Play this Character card from your trash."
+  },
+  {
+    "code": "OP18-059",
+    "name": "I Pray For Your Success.",
+    "type": "Event",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] You may rest 1 of your DON!! cards and trash 1 card with a type including \"Baroque Works\" from your hand: Draw 2 cards.\n[Counter] You may trash 1 card from your hand: Up to 1 of your Leader or Characters gains +3000 power during this battle."
+  },
+  {
+    "code": "OP18-050",
+    "name": "Mr.3 & Miss.Goldenweek",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Blocker]\n[On Play] If your Leader's type includes \"Baroque Works\", up to 1 of your opponent's Characters with a cost of 7 or less cannot attack until the end of your opponent's next End Phase."
+  },
+  {
+    "code": "OP18-049",
+    "name": "Mr.2.Bon.Kurei(Bentham)",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 card with a type including \"Baroque Works\", add it to your hand and place the rest at the bottom of your deck in any order. Then, give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+  },
+  {
+    "code": "OP18-085",
+    "name": "Cerberus",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[Activate: Main] You may return this Character to the owner's hand: Up to 1 of your [Saint Shamrock] Characters gains [Rush], [Banish], or [Unblockable] during this turn."
+  },
+  {
+    "code": "OP18-004",
+    "name": "Karoo",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "Apply each of the following effects based on this Character's power:\n• If it has 5000 power or more, this Character gains [Rush].\n• If it has 6000 power or more, this Character gains [Banish].\n• If it has 7000 power or more, this Character gains [Unblockable]."
+  },
+  {
+    "code": "OP18-097",
+    "name": "Abyss Pentagram",
+    "type": "Stage",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "If your Leader has the {Celestial Dragons} type, the cost of playing {Holy Knights of God} or {Five Elders} type Character cards with a cost of 2 or more from your hand will be reduced by 1.\n[On Play] Draw 1 card and trash 2 cards from the top of your deck."
+  },
+  {
+    "code": "OP18-103",
+    "name": "Jabra",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 6,
+    "power": 8000,
+    "ability": "[On K.O.] Add up to 1 card from the top of your deck to the top of your Life cards. Then, trash up to 1 card from the top of your opponent's Life cards."
+  },
+  {
+    "code": "OP18-075",
+    "name": "Thousand Sunny",
+    "type": "Stage",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": null,
+    "ability": "[On Play] Draw 1 card, then add up to 1 DON!! card as rested from your DON!! deck.\n[Activate: Main] DON!! -2, you may rest this Stage: Set up to 1 of your {Straw Hat Crew} type Characters with 7000 power or less as active."
+  },
+  {
+    "code": "OP18-105",
+    "name": "Spandam",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": 1000,
+    "ability": null
+  },
+  {
+    "code": "OP18-099",
+    "name": "Kaku",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 9000,
+    "ability": "[On Play] Add up to 1 card with a type including \"CP\" from your hand to the top or bottom of your Life cards face-up."
+  },
+  {
+    "code": "OP18-095",
+    "name": "I'm Late, I'm Very Late!!",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] If your Leader has the {Celestial Dragons} type, look at 5 cards from the top of your deck; reveal up to 1 [Sleeptids] or {Holy Knights of God} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "OP18-047",
+    "name": "Mr.1 (Daz.Bonez)",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 2,
+    "power": 3000,
+    "ability": "[On Play] Your Leader with the {Cross Guild} type or a type including \"Baroque Works\" gains [Unblockable] during this turn.\n(This card cannot be blocked.)"
+  },
+  {
+    "code": "OP18-110",
+    "name": "Blueno",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] Look at 4 cards from the top of your deck; reveal up to 1 card with a type including \"CP\" other than [Blueno] and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Draw 1 card and K.O. up to 1 of your opponent's Characters with a cost of 2 or less."
+  },
+  {
+    "code": "OP18-038",
+    "name": "Shoot Down That Flag.",
+    "type": "Event",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 [Sogeking] or {Straw Hat Crew} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Draw 1 card."
+  },
+  {
+    "code": "OP18-026",
+    "name": "Sanji",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 2,
+    "power": 2000,
+    "ability": "If your {Straw Hat Crew} type Character would be removed from the field by your opponent's effect, you may trash this Character instead."
+  },
+  {
+    "code": "OP18-054",
+    "name": "Mr.8 & Ms. Monday",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 2,
+    "power": 3000,
+    "ability": "[DON!! x1] This Character gains +1000 power.\n[Opponent's Turn] [Once Per Turn] If your Character with a type including \"Baroque Works\" would be removed from the field by your opponent's effect, you may trash 1 card from your hand instead."
+  },
+  {
+    "code": "OP18-052",
+    "name": "Mr.5 & Miss.Valentine",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 5,
+    "power": 4000,
+    "ability": "[DON!!×1] This Character gains +1000 power.\n[On Play] Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 3 or less from your hand."
+  },
+  {
+    "code": "OP18-009",
+    "name": "Super Spot-Billed Duck Troops",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[Rush] (This card can attack on the turn in which it is played.)\n[Activate: Main] You may trash this Character: If you have 9 or more DON!! cards on your field, play up to 1 [Karoo] from your hand."
+  },
+  {
+    "code": "OP18-029",
+    "name": "Tony Tony.Chopper",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 9,
+    "power": 6000,
+    "ability": "[Rush]\n[When Attacking] [Once Per Turn] Give up to 3 rested DON!! cards to your Leader and set this Character as active. Then, this Character will not become active in your next Refresh Phase."
+  },
+  {
+    "code": "OP18-092",
+    "name": "Roronoa Zoro",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 2,
+    "power": 2000,
+    "ability": "If there is a Character with a cost of 12 or more, this Character gains +3000 power.\nIf you have 10 or more cards in your trash, this Character gains [Rush].\n(This card can attack on the turn in which it is played.)"
+  },
+  {
+    "code": "OP18-076",
+    "name": "Shark Submerge 3",
+    "type": "Stage",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": null,
+    "ability": "[On Play] Draw 1 card, then add up to 1 DON!! card as rested from your DON!! deck.\n[On Your Opponent's Attack] You may rest this Stage: Your Leader with 5000 power or less and up to 2 of your Characters gain +1000 power during this turn."
+  },
+  {
+    "code": "OP18-072",
+    "name": "The Franky Family",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Blocker]\n[Activate: Main] [Once Per Turn] You may K.O. 1 of your Stages with a cost of 5 or less: If this Character was played on this turn, give up to 1 of your opponent's Characters 3000 power during this turn."
+  },
+  {
+    "code": "OP18-013",
+    "name": "Pell",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "If your Leader has the {Alabasta} type, this Character gains [Rush]\n[On Play] You may trash 1 Character card with 5000 power or less from your hand: Draw 2 cards and trash up to 1 of your opponent's Characters with 3000 base power or less."
+  },
+  {
+    "code": "OP18-008",
+    "name": "Chaka",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "If your Leader has the {Alabasta} type, this Character gains [Rush].\n[On Play] You may trash 1 Character card with 5000 power or less from your hand: Draw 2 cards and this Character gains [Banish] during this turn."
+  },
+  {
+    "code": "OP18-078",
+    "name": "Mini-Merry",
+    "type": "Stage",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": null,
+    "ability": "[On Play] Draw 1 card, then add up to 1 DON!! card as rested from your DON!! deck.\n[Activate: Main] You may rest this Stage: Give up to a total of 4 of your Leader or Characters 1 rested DON!! Card each."
+  },
+  {
+    "code": "OP18-053",
+    "name": "Mr.7 & Miss.Father'sDay",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 2,
+    "power": 3000,
+    "ability": "[DON!! x1] This Character gains +1000 power.\n[On Play] Look at 3 cards from the top of your deck, reorganize them in any order and place them at the top or bottom of your deck."
+  },
+  {
+    "code": "OP18-117",
+    "name": "Buster Call",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 10,
+    "power": null,
+    "ability": "[Main] You may trash all of your Life cards: If your Leader is [Spandam], trash all Characters and play up to a total of 5 {Vice Admiral} type Character cards with different card names from your deck or trash. Then, shuffle your deck."
+  },
+  {
+    "code": "OP18-109",
+    "name": "Fukurou",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 5,
+    "power": 4000,
+    "ability": "[Blocker]"
+  },
+  {
+    "code": "OP18-010",
+    "name": "Tony Tony.Chopper",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On K.O.] Add up to 1 Character card with 4000 power or less from your trash to your hand."
+  },
+  {
+    "code": "OP18-070",
+    "name": "Tom",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] DON!! -1, you may trash 1 card from your hand: Add up to 2 Stage cards from your trash to your hand."
+  },
+  {
+    "code": "OP18-077",
+    "name": "White Hobby Horse 1",
+    "type": "Stage",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": null,
+    "ability": "[On Play] Draw 1 card, then add up to 1 DON!! card as rested from your DON!! deck.\n[Activate:Main] You may rest this Stage: Up to 1 of your {Straw Hat Crew} type Characters gains [Rush: Character] during this turn."
+  },
+  {
+    "code": "OP18-019",
+    "name": "Quack!!!",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] If you have no Characters with 7000 base power or more, give up to 1 of your opponent's Characters 3000 power during this turn.\n[Counter] Your Leader gains +3000 power during this battle."
+  },
+  {
+    "code": "OP18-039",
+    "name": "Gum-Gum Giant Axe",
+    "type": "Event",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Counter] Up to 1 of your [Monkey.D.Luffy] gains +2000 power during this battle. Then, if your Leader is active, draw 1 card."
+  },
+  {
+    "code": "OP18-080",
+    "name": "Van Augur",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[Your Turn] [Once Per Turn] When a card is trashed from your hand by your [Marshall.D.Teach] Leader's effect, if you have no other [Van Augur], draw 1 card.\n[On K.O.] Draw 1 Card."
+  },
+  {
+    "code": "OP18-074",
+    "name": "Can You Please Sail on the Ship I Made?!",
+    "type": "Event",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Counter] If you have a Stage with a cost of 5 or more, up to 1 of your Leader or Characters gains +4000 power during this battle."
+  },
+  {
+    "code": "OP18-116",
+    "name": "Iron Body Empty Tree",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Counter] You may trash 1 card from your hand: Up to 1 of your Leader or Characters gains +3000 power during this battle.\n[Trigger] If your Leader's type includes \"CP\", rest up to 1 of your opponent's Characters."
+  },
+  {
+    "code": "OP18-101",
+    "name": "Kumadori",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": "[On K.O.] Add up to 1 card with a type including \"CP\" from your hand to the top or bottom of your Life cards face-up.\n[Trigger] If your Leader's type includes \"CP\", K.O. or rest up to 1 of your opponent's Characters with a cost of 6 or less."
+  },
+  {
+    "code": "OP18-002",
+    "name": "Igaram",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] You may trash 1 {Alabasta} type card from your hand: Draw 2 cards."
+  },
+  {
+    "code": "OP18-015",
+    "name": "Eyelashes",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[On your Opponent's Attack] You may trash this Character:\nIf your Leader has the {Alabasta} type, give up to 1 of your opponent's Leader or Characters -3000 power during this turn."
+  },
+  {
+    "code": "OP18-108",
+    "name": "Funkfreed",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[On Play] You may trash 1 card with a type including \"CP\" from your hand: Draw 2 cards.\n[Activate: Main] You may rest this Character: Up to 1 of your [Spandam] gains +1000 power during this turn."
+  },
+  {
+    "code": "OP18-044",
+    "name": "Mr.Beans & Miss.Katherina",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[DON!!×1] This Character gains +1000 power.\n[On Play] Draw 1 card and trash 1 card from your hand."
+  },
+  {
+    "code": "OP18-036",
+    "name": "Monkey.D.Luffy",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 2,
+    "power": 0,
+    "ability": "[End of Your Turn] You may trash this Character: Draw 1 card and set your Leader as active."
+  },
+  {
+    "code": "OP18-055",
+    "name": "Mr.9 & Ms.Wednesday",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[DON!!×1] This Character gains +1000 power.\n[On Play] Return up to 1 of your opponent's Characters with a cost of 2 or less to the owner's hand."
+  },
+  {
+    "code": "OP18-115",
+    "name": "Ten Finger Pistol",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": null,
+    "ability": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 5 or less."
+  },
+  {
+    "code": "OP18-003",
+    "name": "Sea Cat",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "OP18-056",
+    "name": "Mr.13 & Ms.Friday",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 2,
+    "power": 3000,
+    "ability": "[DON!!x1] This Character gains +1000 power.\n[On Play] You may place 1 of your Characters with a type including \"Baroque Works\" other than this Character at the bottom of your deck: Your opponent trashes 1 card from their hand."
+  },
+  {
+    "code": "OP18-043",
+    "name": "Accelegator",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "OP18-094",
+    "name": "Hee Hee Hee!! I Smell Adventure!!",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 {Elbaph} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Draw 1 card."
+  },
+  {
+    "code": "OP18-030",
+    "name": "Nami",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": "[Opponent's Turn] If this Character is rested, give this Character 2000 power."
+  },
+  {
+    "code": "OP18-066",
+    "name": "Zambai",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Activate:Main] You may K.O. 1 of your Stages with a cost of 5 or less: This Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)"
+  },
+  {
+    "code": "OP18-057",
+    "name": "Atomic Dicer",
+    "type": "Event",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] You may rest 3 of your DON!! cards: Return up to 1 Character with a cost of 5 or less to the owner's hand.\n[Counter] Your Leader gains +3000 power during this battle."
+  },
+  {
+    "code": "OP18-018",
+    "name": "Let's Go, Karoo!!",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] All of your {Alabasta} type Characters gain +1000 power during this turn.\n[Trigger] Up to 1 of your Leader or Characters gains +2000 power during this turn."
+  },
+  {
+    "code": "OP18-016",
+    "name": "Monkey.D.Luffy",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 6,
+    "power": 7000,
+    "ability": "[Banish]\n[On K.O.] Play up to 1 {Alabasta} type Character card with 6000 power or less from your hand."
+  },
+  {
+    "code": "OP18-041",
+    "name": "Ms. All Sunday",
+    "type": "Leader",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": null,
+    "power": 5000,
+    "ability": "When your Character with a type including \"Baroque Works\" and 3000 base power or more is K.O.'d, draw 1 card, and your opponent trashes 1 card from their hand."
+  },
+  {
+    "code": "OP18-025",
+    "name": "Gonbe",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[End of Your Turn] If this Character is rested, set your Leader as active."
+  },
+  {
+    "code": "OP18-045",
+    "name": "Mr.Prince",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "Also treat this card's name as [Sanji] according to the rules.\nThis Character gains +1000 power for every 5 Events in your trash."
+  },
+  {
+    "code": "OP18-028",
+    "name": "Chimney",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 2,
+    "power": 0,
+    "ability": "[Activate: Main] You may rest 1 of your [Gonbe] and this Character: Set your [Monkey.D.Luffy] Leader as active."
+  },
+  {
+    "code": "OP18-058",
+    "name": "This Kingdom is Doomed. You Can't Save It!",
+    "type": "Event",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": null,
+    "ability": "[Main] You may return 1 of your Characters to the owner's hand: Place up to 1 Character with a cost of 4 or less at the bottom of the owner's deck.\n[Trigger] Activate this card's Main effect."
+  },
+  {
+    "code": "OP18-086",
+    "name": "Goldberg",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "This Character gains +12 cost.\n[On K.O.] K.O. up to 1 of your opponent's Characters with cost of 4 or less."
+  },
+  {
+    "code": "OP18-006",
+    "name": "Koza",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "If you have [Nefeltari Vivi], this Character gains [Rush] and +1000 power.\n(This card can attack on the turn in which it is played.)"
+  },
+  {
+    "code": "OP18-024",
+    "name": "Kokoro",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 2,
+    "power": 0,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[End of Your Turn] You may trash this Character: Set your Leader as active."
+  },
+  {
+    "code": "OP18-082",
+    "name": "Catarina Devon",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 5,
+    "power": 3000,
+    "ability": "[When Attacking] This Character's base power becomes the same as your opponent's Leader's power during this turn.\n[On K.O.] You may trash 1 card from your hand: If your Leader has the {Blackbeard Pirates} type, play this Character card from your trash rested."
+  },
+  {
+    "code": "OP18-037",
+    "name": "Yokozuna",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 2000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Rest up to 1 of your opponent's cards."
+  },
+  {
+    "code": "OP18-106",
+    "name": "Doberman",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[Double Attack] (This card deals 2 damage.)"
+  },
+  {
+    "code": "OP18-017",
+    "name": "Roronoa Zoro",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 4000,
+    "ability": "[Once Per Turn] If your {Alabasta} type Character would be removed from the field by your opponent's effect, you may give your Leader -2000 power during this turn instead.\n[When Attacking] Up to 1 of your {Alabasta} type Characters gains [Rush] during this turn."
+  },
+  {
+    "code": "OP18-091",
+    "name": "Brogy",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "This Character gains +12 cost.\n[When Attacking] You may trash 1 card from your hand: Add up to 1 of your Character cards with a cost of 2 or less from your trash to your hand."
+  },
+  {
+    "code": "OP18-032",
+    "name": "Buggy",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[On Play] / [On K.O.] Up to 1 of your opponent's rested Characters with 8000 power or less will not become active in your opponent's next Refresh Phase."
+  },
+  {
+    "code": "OP18-098",
+    "name": "Onigumo",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[Unblockable] (This card cannot be blocked.)"
+  },
+  {
+    "code": "OP18-020",
+    "name": "Stop Fighting!!!",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Counter] You may add all of your Life cards to your hand: If your Leader is [Nefeltari Vivi], give your opponent's Leader and all of their Characters -5000 power during this turn."
+  },
+  {
+    "code": "OP18-104",
+    "name": "Strawberry",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[Banish] (When this card deals damage, the target card is trashed without activating its Trigger.)"
+  },
+  {
+    "code": "OP18-111",
+    "name": "Momonga",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[Rush] (This card can attack on the turn in which it is played.)"
+  },
+  {
+    "code": "OP18-112",
+    "name": "Yamakaji",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+  },
+  {
+    "code": "OP18-089",
+    "name": "Dorry",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "This Character gains +12 cost.\n[On Play] You may trash 1 card from your hand: Your opponent trashes 1 card from their hand."
+  },
+  {
+    "code": "OP18-063",
+    "name": "Kiwi & Mozu",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 3,
+    "power": 1000,
+    "ability": "[On Play] You may K.O. 1 of your Stages with a cost of 5 or less: Add up to 1 DON!! card as rested from your DON!! deck."
+  },
+  {
+    "code": "OP18-114",
+    "name": "Wanze",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[On Play] Look at all of your Life cards and place them back in your Life area in any order."
+  },
+  {
+    "code": "OP18-107",
+    "name": "Nero",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 4000,
+    "ability": "[Blocker]"
+  },
+  {
+    "code": "OP18-040",
+    "name": "Diable Jambe Flambe Shot",
+    "type": "Event",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": null,
+    "ability": "[Main] K.O. up to 1 of your opponent's rested Characters with a cost of 7 or less.\n[Trigger] Rest up to 1 of your opponent's Characters with a cost of 7 or less."
+  },
+  {
+    "code": "OP18-022",
+    "name": "Monkey.D.Luffy",
+    "type": "Leader",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": null,
+    "power": 5000,
+    "ability": "[DON!!×3] [When Attacking] [Once Per Turn] You may set this Leader as active. If you do, this Leader will not become active in your next Refresh Phase."
+  },
+  {
+    "code": "OP18-001",
+    "name": "Karoo",
+    "type": "Leader",
+    "color_1": "Blue",
+    "color_2": "Red",
+    "cost": null,
+    "power": 5000,
+    "ability": "All of your Characters with both the {Animal} and {Alabasta} types gain [Rush] and +1000 power.\n[Once Per Turn] When your {Alabasta} type Character is K.O.'d, draw 1 card."
+  },
+  {
+    "code": "OP18-087",
+    "name": "Stansen",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "This Character gains +12 cost.\nIf you only have Characters with a cost of 12 or more, this Character gains +2000 power."
+  },
+  {
+    "code": "OP18-014",
+    "name": "Portgas.D.Ace",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 3,
+    "power": 5000,
+    "ability": "[When Attacking] Up to 1 of your {Alabasta} type Characters gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)"
+  },
+  {
+    "code": "OP18-071",
+    "name": "Trebol",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Once Per Turn] If your {Donquixote Pirates} type Character would be removed from the field by your opponent's effect, you may DON!! 1 instead.\n[Opponent's Turn] If your Leader is {Sugar}, this Characters gains [Blocker] and +2000 power."
+  },
+  {
+    "code": "OP18-067",
+    "name": "Charlotte Smoothie",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] You may trash 1 {Big Mom Pirates} type card from your hand: Draw 2 cards."
+  },
+  {
+    "code": "OP18-068",
+    "name": "Senor Pink",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 8,
+    "power": 9000,
+    "ability": "[Once Per Turn] If this Character would be K.O.'d, you may DON!! 1 instead.\n[On Play] DON!! 1: Up to 1 of your opponent's Characters with a cost of 7 or less cannot be rested until the end of your opponent's next End Phase."
+  },
+  {
+    "code": "OP18-007",
+    "name": "Smoker",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "If your Leader has the {Navy} type, this Character gains [Banish] and +1000 power.\n(When this card deals damage, the target card is trashed without activating its Trigger.)"
+  },
+  {
+    "code": "OP18-102",
+    "name": "Jerry",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "OP18-069",
+    "name": "Sodomu & Gomora",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If your {The Franky Family} type Character would be K.O.'d, you may DON!! -1 and rest this Character instead."
+  },
+  {
+    "code": "OP18-042",
+    "name": "Hack",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[On K.O.] Draw 1 card.\n[Activate: Main] [Once Per Turn] Give up to 1 rested DON!! card to 1 of your {Dressrosa} type Leader or Characters."
+  },
+  {
+    "code": "OP18-081",
+    "name": "Oars",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 10,
+    "power": 11000,
+    "ability": "If you have a [Gecko Moria] Character, this Character gains [Double Attack] and [Blocker]."
+  },
+  {
+    "code": "OP18-090",
+    "name": "Brook",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 7,
+    "power": 9000,
+    "ability": null
+  },
+  {
+    "code": "OP18-035",
+    "name": "Michael & Hoichael",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 3,
+    "power": 5000,
+    "ability": null
+  },
+  {
+    "code": "OP18-062",
+    "name": "Oimo & Kashii",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 8,
+    "power": 10000,
+    "ability": null
+  },
+  {
+    "code": "OP18-073",
+    "name": "T-Bone",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": 7000,
+    "ability": null
+  },
+  {
+    "code": "OP18-079",
+    "name": "Spandam",
+    "type": "Leader",
+    "color_1": "Black",
+    "color_2": "Yellow",
+    "cost": null,
+    "power": 5000,
+    "ability": "[Activate: Main] You may rest 2 of your DON!! cards and this Leader and trash 1 card with a type including \"CP\" from your hand: Add up to 1 card from the top of your deck to the top of your Life cards."
+  },
+  {
+    "code": "OP18-021",
+    "name": "Franky",
+    "type": "Leader",
+    "color_1": "Green",
+    "color_2": "Purple",
+    "cost": null,
+    "power": 5000,
+    "ability": "All Stage cards in your hand have a +3000 Counter. [Activate:Main] [Once Per Turn] DON!! -1: Play up to 1 Stage card with a cost of 5 or less from your hand."
+  },
+  {
+    "code": "OP18-060",
+    "name": "Saint Gunko",
+    "type": "Leader",
+    "color_1": "Purple",
+    "color_2": "Black",
+    "cost": null,
+    "power": 5000,
+    "ability": "[Once Per Turn] When a Character is played from your trash, draw 2 cards and trash 1 card from your hand. [Activate: Main] [Once Per Turn] You may trash 1 card from your hand: If you have a Character with 8000 base power or more, add up to 1 DON!! card as active from your DON!! deck."
+  },
+  {
+    "code": "OP15-113",
+    "name": "Roronoa Zoro",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": "[On Play] You may trash 1 card from your hand: Add up to 1 card from the top of your deck to the top of your Life cards."
+  },
+  {
+    "code": "OP15-092",
+    "name": "Monkey.D.Luffy",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "Apply each of the following effects based on the number of cards in your trash:\n• If there are 10 or more cards, this Character's base power becomes 9000 and it gains +10 cost.\n• If you have 20 or more cards, during your opponent's turn, your Leader's base power becomes 7000.\n• If you have 30 or more cards, this Character gains +1000 power."
+  },
+  {
+    "code": "OP15-046",
+    "name": "Sabo",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 7,
+    "power": 9000,
+    "ability": "[Blocker][On Play] If your Leader has the {Dressrosa} type, activate up to 1 {Dressrosa} type Event from your hand."
+  },
+  {
+    "code": "EB04-058",
+    "name": "Borsalino",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On Play] If you have 2 or less Life cards, add up to 1 card from the top of your deck to the top of your Life cards."
+  },
+  {
+    "code": "OP15-032",
+    "name": "Brook",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 6,
+    "power": 6000,
+    "ability": "[On Play] Rest up to 1 of your opponent's cards.\n[Activate: Main] You may trash this Character: If your Leader has the {Straw Hat Crew} type, set up to 1 of your Characters with a base cost of 8 or less as active."
+  },
+  {
+    "code": "OP15-053",
+    "name": "Rebecca",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[DON!! x1] This Character gains [Blocker].\n[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {Dressrosa} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "OP15-040",
+    "name": "Viola",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {Dressrosa} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "EB04-007",
+    "name": "Roronoa Zoro",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 7,
+    "power": 9000,
+    "ability": "[On Play] Your Leader gains +2000 power until the end of your opponent's next End Phase.[Activate: Main] [Once Per Turn] If your opponent has a Character with 8000 power or more, this Character gains [Rush: Character] during this turn."
+  },
+  {
+    "code": "OP15-086",
+    "name": "Nami",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 8,
+    "power": 6000,
+    "ability": "[On Play] If your Leader has the {Straw Hat Crew} type, play up to 1 {Straw Hat Crew} type Character with a cost of 7 or less from your trash. The Character played with this effect gains [Rush] during this turn."
+  },
+  {
+    "code": "OP15-020",
+    "name": "Fire Fist",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 7,
+    "power": null,
+    "ability": "[Main] Your Leader gains +3000 power during this turn and give up to 1 of your opponent's Characters -8000 power until the end of your opponent's next End Phase. Then, you may trash 2 cards from your hand. If you do, K.O. up to 1 of your opponent's Characters with 0 power or less."
+  },
+  {
+    "code": "OP15-078",
+    "name": "Mamaragan",
+    "type": "Event",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] DON!! 2: Draw 1 card. Then, rest up to 1 of your opponent's Characters with 5000 power or less.\n[Counter] Up to 1 of your Leader or Character cards gains +1000 power during this battle. Then, if you have 6 or less DON!! cards on your field, draw 1 card."
+  },
+  {
+    "code": "OP15-060",
+    "name": "Enel",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 6,
+    "power": 8000,
+    "ability": "If you have 6 or less DON!! cards on your field, this Character cannot be removed from the field by your opponent's effects and gains +2000 power.\n[Activate: Main] DON!! 1: This Character gains [Blocker] until the end of your opponent's next End Phase. Then, trash 1 card from your hand."
+  },
+  {
+    "code": "EB04-044",
+    "name": "Koby",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 6,
+    "power": 7000,
+    "ability": "[Once Per Turn] If your Leader has the \"Navy\" type and this Character would be removed from the field, you can discard 1 card from your hand instead.[Your Turn] [Once Per Turn] When one of your opponent’s Characters is KO’d, draw 1 card."
+  },
+  {
+    "code": "OP15-114",
+    "name": "Wyper",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[On Play] You may turn 1 card from the top of your Life cards face-up: Give all of your opponent's Characters 2000 power during this turn. Then, K.O. all of your opponent's Characters with 0 power or less.[Activate: Main] [Once Per Turn] Give up to 1 rested DON!! card to 1 of your {Sky Island} type Leader or Character cards."
+  },
+  {
+    "code": "OP15-052",
+    "name": "Leo",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If your Character with 7000 base power or less would be removed from the field by your opponent's effect, you may place 1 of your Characters at the bottom of the owner's deck instead."
+  },
+  {
+    "code": "EB04-054",
+    "name": "Bartholomew Kuma",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[On Play] If you have 2 or less Life cards, add up to 1 card from the top of your deck to the top of your Life cards.[On K.O.] Add up to 1 card from the top of your opponent's Life cards to the owner's hand."
+  },
+  {
+    "code": "OP15-023",
+    "name": "Arlong",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On K.O.] Up to 2 of your opponent's rested cards will not become active in your opponent's next Refresh Phase.[Activate: Main] [Once Per Turn] You may give 1 of your opponent's rested DON!! cards to 1 of your opponent's Characters: Give up to 1 DON!! card from its owner's cost area to its owner's Leader or 1 of their Characters."
+  },
+  {
+    "code": "EB04-047",
+    "name": "Helmeppo",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 3,
+    "power": 3000,
+    "ability": "[Activate: Main] You may trash this Character: Play up to 1 {SWORD} type Character card with a cost of 3 or less other than [Helmeppo] from your hand or trash."
+  },
+  {
+    "code": "EB04-003",
+    "name": "Smoker & Tashigi",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 8,
+    "power": 8000,
+    "ability": "[Rush] (This card can attack on the turn in which it is played.)[Opponent's Turn] Your {Navy} type Leader's base power becomes 7000."
+  },
+  {
+    "code": "OP15-088",
+    "name": "Pirates Docking Six",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 5,
+    "power": 7000,
+    "ability": "This Character gains +6 cost.\n[On Play] You may trash 3 cards from the top of your deck: Play up to 1 {Straw Hat Crew} type Character card with a cost of 2 or less from your trash."
+  },
+  {
+    "code": "OP15-085",
+    "name": "Tony Tony.Chopper",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 2,
+    "power": 2000,
+    "ability": "[On Play] Trash 3 cards from the top of your deck.[Activate: Main] You may trash this Character: If your Leader has the {Straw Hat Crew} type, add up to 1 {Straw Hat Crew} type Character card other than [Tony Tony.Chopper] from your trash to your hand."
+  },
+  {
+    "code": "OP15-047",
+    "name": "Sanji",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On Play] Up to 1 of your Characters gains [Unblockable] during this turn.(This card cannot be blocked.)"
+  },
+  {
+    "code": "EB04-002",
+    "name": "Jewelry Bonney",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] Look at 4 cards from the top of your deck; reveal up to 1 {Egghead} or {Straw Hat Crew} type card other than [Jewelry Bonney] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "OP15-066",
+    "name": "Satori",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] DON!! 1: Draw 1 card.\n[When Attacking] If you have 6 or less DON!! cards on your field, look at 2 cards from the top of your deck and place them at the top or bottom of your deck in any order."
+  },
+  {
+    "code": "OP15-021",
+    "name": "Just Watch Me, Ace!!!",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": null,
+    "ability": "If you have 4 or more Events in your trash, give this card in your hand -3 cost.[Main]/[Counter] Give up to 1 of your opponent's Characters -3000 power during this turn."
+  },
+  {
+    "code": "OP15-008",
+    "name": "Krieg",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 8,
+    "power": 9000,
+    "ability": "[On Play] Give up to 3 of your opponent's rested DON!! cards to 1 of your opponent's Characters. Then, this Character gains [Rush] during this turn.[Activate: Main] [Once Per Turn] If this Character was played on this turn, give all of your opponent's Characters -1000 power during this turn for every DON!! card given to that Character."
+  },
+  {
+    "code": "OP15-007",
+    "name": "Gin",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 6,
+    "power": 7000,
+    "ability": "[On Play] If your Leader has the {East Blue} type, play up to 1 Character card with a cost of 5 or less from your hand."
+  },
+  {
+    "code": "OP15-067",
+    "name": "Shura",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If you have 6 or less DON!! cards on your field, this Character gains [Rush].\n(This card can attack on the turn in which it is played.)\n[On Play] DON!! 1: Draw 1 card."
+  },
+  {
+    "code": "EB04-008",
+    "name": "Distorted Future",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] If you have 2 or less Life cards, give up to 1 of your opponent's Characters -3000 power during this turn.[Counter] Your Leader gains +3000 power during this battle."
+  },
+  {
+    "code": "OP15-054",
+    "name": "And No One Else Can Have It! It's Our Memento of Him",
+    "type": "Event",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 4,
+    "power": null,
+    "ability": "[Main] If your Leader is [Lucy], choose one:• Draw 2 cards and trash 1 card from your hand. Then, play up to 1 {Dressrosa} type Character card with a cost of 4 or less from your hand.• Return up to 1 Stage to the owner's hand."
+  },
+  {
+    "code": "OP15-077",
+    "name": "Lightning Dragon",
+    "type": "Event",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] DON!! 1: Draw 1 card. Then, up to 1 of your opponent's rested Characters with 6000 power or less will not become active in your opponent's next Refresh Phase."
+  },
+  {
+    "code": "OP15-057",
+    "name": "Dressrosa Kingdom",
+    "type": "Stage",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[On Play] If your Leader has the {Dressrosa} type, draw 1 card.\n[On Your Opponent's Attack] You may rest this Stage and trash 1 Event or Stage card from your hand: Up to 1 of your Leader or Character cards gains +2000 power during this battle."
+  },
+  {
+    "code": "OP15-108",
+    "name": "Nami",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {Sky Island} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "OP15-061",
+    "name": "Ohm",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] DON!! 1: Draw 1 card.\n[When Attacking] If you have 6 or less DON!! cards on your field, give up to 1 of your opponent's Characters 1000 power during this turn."
+  },
+  {
+    "code": "OP15-056",
+    "name": "Would You Let Me Eat the Flame-Flame Fruit?",
+    "type": "Event",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 7,
+    "power": null,
+    "ability": "[Main] Draw 2 cards. Then, your [Lucy] Leader gains [Double Attack] and +3000 power during this turn.(This card deals 2 damage.)[Trigger] Draw 2 cards."
+  },
+  {
+    "code": "OP15-118",
+    "name": "Enel",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 6,
+    "power": 8000,
+    "ability": "If you have 6 or less DON!! cards on your field, this Character cannot be removed from the field by your opponent's effects and gains +2000 power.\n[On Play] DON!! 1: Look at 5 cards from the top of your deck and add up to 1 card to your hand. Then, place the rest at the bottom of your deck in any order, and trash 1 card from your hand."
+  },
+  {
+    "code": "OP15-109",
+    "name": "Nico Robin",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[On Play] You may add 1 card from the top of your Life cards to your hand: If your Leader has the {Straw Hat Crew} type, add up to 1 card from the top of your deck to the top of your Life cards. Then, play up to 1 {Sky Island} type Character card with a cost of 5 or less from your hand."
+  },
+  {
+    "code": "OP15-081",
+    "name": "Sanji",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] If your Leader has the {Straw Hat Crew} type, trash 5 cards from the top of your deck."
+  },
+  {
+    "code": "OP15-116",
+    "name": "Gum-Gum Golden Rifle",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] If your Leader has the {Straw Hat Crew} type, trash 1 card from the top of your Life cards. Then, add up to 1 card from the top of your deck to the top of your Life cards and trash 1 card from your hand.[Counter] Your Leader gains +4000 power during this battle."
+  },
+  {
+    "code": "OP15-094",
+    "name": "Roronoa Zoro",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 2,
+    "power": 1000,
+    "ability": "If your {Straw Hat Crew} type Character other than this Character would be removed from the field by your opponent's effect, you may trash this Character instead.\n[Blocker]"
+  },
+  {
+    "code": "OP15-035",
+    "name": "Laboon",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If your Character with 7000 base power or less would be removed from the field by your opponent's effect, you may rest 2 of your cards instead."
+  },
+  {
+    "code": "EB04-050",
+    "name": "I'll Whip You Into Shape.",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] Up to 1 of your {SWORD} type Leader or Character cards can also attack active Characters during this turn.[Counter] Your Leader gains +3000 power during this battle."
+  },
+  {
+    "code": "OP15-076",
+    "name": "Lightning Beast Kiten",
+    "type": "Event",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] DON!! 1: If your Leader is [Enel], draw 1 card. Then, give up to 1 of your opponent's Characters 1000 power during this turn.\n[Counter] Up to 1 of your [Enel] cards gains +2000 power during this battle."
+  },
+  {
+    "code": "OP15-119",
+    "name": "Monkey.D.Luffy",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 5,
+    "power": 7000,
+    "ability": "If you have 6 or more DON!! cards on your field, this Character gains [Rush].When your opponent activates an Event or [Blocker], reveal up to 1 card from the top of your Life cards. This Character gains +1000 power during this turn per 1 cost on the revealed card."
+  },
+  {
+    "code": "EB04-048",
+    "name": "Rob Lucci",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": "If your Leader's type includes \"CP\", this Character gains +1000 power and -2 cost for every 5 cards in your trash.[On Play] You may trash 1 of your Characters: Draw 1 card."
+  },
+  {
+    "code": "EB04-061",
+    "name": "Monkey.D.Luffy",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 10,
+    "power": 12000,
+    "ability": "If you have 1 or less Life cards, give this card in your hand -1 cost.[On Play] You may trash 1 card from your hand: Your Leader gains +2000 power until the end of your opponent's next End Phase. Then, this Character gains [Blocker] until the end of your opponent's next End Phase."
+  },
+  {
+    "code": "OP15-071",
+    "name": "Holly",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "All of your [Ohm] cards and this Character gain [Double Attack].(This card deals 2 damage.)[Opponent's Turn] All of your [Ohm] cards' base power and this Character's base power become 6000."
+  },
+  {
+    "code": "OP15-009",
+    "name": "Koby",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If your Character with 7000 base power or less would be removed from the field by your opponent's effect, you may give your Leader -2000 power during this turn instead."
+  },
+  {
+    "code": "OP15-075",
+    "name": "El Thor",
+    "type": "Event",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] DON!! 1: If your Leader is [Enel], up to 1 of your Leader or Character cards gains +1000 power during this turn. Then, K.O. up to 1 of your opponent's Characters with 3000 power or less.\n[Counter] Up to 1 of your [Enel] cards gains +2000 power during this battle."
+  },
+  {
+    "code": "OP15-027",
+    "name": "Dracule Mihawk",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On Play] Rest up to 1 of your opponent's Characters with a DON!! card given."
+  },
+  {
+    "code": "OP15-096",
+    "name": "Swallow Bond en Avant",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] You may rest 1 of your DON!! cards: If your Leader has the {Straw Hat Crew} type, trash 5 cards from the top of your deck.\n[Counter] You may trash 1 card from your hand: Up to 1 of your Leader or Character cards gains +3000 power during this battle."
+  },
+  {
+    "code": "OP15-090",
+    "name": "Perona",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If your Character with 7000 base power or less would be removed from the field by your opponent's effect, you may trash 1 card from your hand instead."
+  },
+  {
+    "code": "OP15-038",
+    "name": "It's an Order! Do Not Defy Me!!!",
+    "type": "Event",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] Up to 1 of your opponent's rested Characters with a cost of 8 or less that has 2 or more DON!! cards given will not become active in your opponent's next Refresh Phase.[Counter] Up to 1 of your [Krieg] cards gains +4000 power during this battle."
+  },
+  {
+    "code": "OP15-055",
+    "name": "Go Ahead and Use 'Em, Mr. Luffy!!!",
+    "type": "Event",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": null,
+    "ability": "[Main] Choose one:• Draw 2 cards.• Up to 1 of your {Dressrosa} type Characters gains [Blocker] until the end of your opponent's next End Phase."
+  },
+  {
+    "code": "OP15-025",
+    "name": "Kuro",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 7,
+    "power": 7000,
+    "ability": "[Blocker][On Play] Give up to 2 DON!! cards from your opponent's cost area to 1 of your opponent's Characters. Then, at the end of this turn, up to 1 rested Character with 3 or more DON!! cards given will not become active in your opponent's next Refresh Phase."
+  },
+  {
+    "code": "OP15-006",
+    "name": "Cavendish",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 4000,
+    "ability": "If you have 4 or more Events in your trash, this Character gains +2000 power."
+  },
+  {
+    "code": "OP15-024",
+    "name": "Usopp",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[Opponent's Turn] This Character cannot be rested by your opponent's Leader and Character effects and gains [Blocker].\n[On K.O.] Rest up to 1 of your opponent's Leader or Character cards with a cost of 7 or less."
+  },
+  {
+    "code": "OP15-084",
+    "name": "Dr. Hogback",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] If your Leader has the {Thriller Bark Pirates} type, trash 5 cards from the top of your deck.\n[On K.O.] If you have 6 or less cards in your hand, draw 1 card."
+  },
+  {
+    "code": "OP15-003",
+    "name": "Alvida",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "If this Character would be K.O.'d, you may trash 1 Character card with a power of 6000 or less from your hand instead.[Activate: Main] [Once Per Turn] You may give 1 of your opponent's rested DON!! cards to 1 of your opponent's Characters: Give up to 1 rested DON!! card to its owner's Leader or 1 of their Characters."
+  },
+  {
+    "code": "OP15-026",
+    "name": "Jango",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {East Blue} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.[Activate: Main] You may trash this Character: Give up to 1 of your opponent's rested DON!! cards to 1 of your opponent's Characters."
+  },
+  {
+    "code": "OP15-014",
+    "name": "Bartolomeo",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": "If this Character would be K.O.'d, you may trash 1 Event from your hand instead.[On Play] Activate up to 1 {Dressrosa} type Event with a base cost of 3 or less from your hand."
+  },
+  {
+    "code": "OP15-095",
+    "name": "Gum-Gum Storm",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] You may rest 1 of your DON!! cards: If you have 15 or more cards in your trash, up to 1 of your {Straw Hat Crew} type Leader or Character cards gains +3000 power during this turn.\n[Counter] If you have 15 or more cards in your trash, up to 1 of your Leader or Character cards gains +4000 power during this battle."
+  },
+  {
+    "code": "OP15-087",
+    "name": "Nico Robin",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 5,
+    "power": 7000,
+    "ability": "If you have 10 or more cards in your trash, this Character gains [Blocker].\n[On Play] Draw 2 cards and trash 2 cards from your hand."
+  },
+  {
+    "code": "OP15-036",
+    "name": "Ryuma",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 6,
+    "power": 8000,
+    "ability": "[On Play]/[When Attacking] K.O. up to 1 of your opponent's rested Characters with a cost of 4 or less."
+  },
+  {
+    "code": "OP15-105",
+    "name": "Jewelry Bonney",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If your Character with 7000 base power or less would be removed from the field by your opponent's effect, you may add 1 card from the top of your Life cards to your hand instead."
+  },
+  {
+    "code": "OP15-063",
+    "name": "Gedatsu",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] DON!! 1: Draw 1 card.\n[On K.O.] If you have 6 or less DON!! cards on your field, K.O. up to 1 of your opponent's Characters with 2000 power or less."
+  },
+  {
+    "code": "OP15-042",
+    "name": "Kyros",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 5000,
+    "ability": "[On Play] You may trash 1 card from your hand: If your Leader is [Rebecca], this Character gains [Rush] during this turn.\n[On K.O.] Add this Character card from your trash to your hand."
+  },
+  {
+    "code": "OP15-098",
+    "name": "Monkey.D.Luffy",
+    "type": "Leader",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": null,
+    "power": 5000,
+    "ability": "If your {Sky Island} type Character with 6000 base power or more would be removed from the field by your opponent, you may add 1 card from the top of your Life cards to your hand instead."
+  },
+  {
+    "code": "OP15-111",
+    "name": "Mont Blanc Noland",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[DON!! x1] [When Attacking] Up to 1 of your [Kalgara] cards gains [Rush] during this turn.(This card can attack on the turn in which it is played.)"
+  },
+  {
+    "code": "OP15-051",
+    "name": "Monkey.D.Luffy",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[Opponent's Turn] If your Leader has the \"Dressrosa\" type, this Character gains +3000 power."
+  },
+  {
+    "code": "EB04-043",
+    "name": "Kaku",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[Once Per Turn] If your black Character with a base cost of 5 or less would be K.O.'d by your opponent's effect, you may place 3 cards from your trash at the bottom of your deck in any order instead.[On Play] Trash 2 cards from the top of your deck."
+  },
+  {
+    "code": "OP15-019",
+    "name": "Barrier Bulls",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 3,
+    "power": null,
+    "ability": "[Main] Draw 1 card and your Leader gains +1000 power until the end of your opponent's next End Phase.[Trigger] Give up to 1 of your opponent's Characters -4000 power during this turn."
+  },
+  {
+    "code": "OP15-079",
+    "name": "Absalom",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On K.O.] Add up to 1 {Thriller Bark Pirates} type card from your trash to your hand.\n[Trigger] Activate this card's [On K.O.] effect."
+  },
+  {
+    "code": "EB04-053",
+    "name": "Sentomaru",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 2,
+    "power": 1000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On Block] If you have 2 or less Life cards, draw 1 card."
+  },
+  {
+    "code": "EB04-056",
+    "name": "Pacifista",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": 1000,
+    "ability": "If you have [Jewelry Bonney] and you have 0 Life cards, this Character gains [Blocker].(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+  },
+  {
+    "code": "OP15-080",
+    "name": "Oars",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": 0,
+    "ability": "If you have [Gecko Moria] with 10000 power or more on your field and there are no other [Oars] cards, this Character gains +7000 power.\n[On K.O.] You may place 3 cards from your trash at the bottom of your deck in any order: Play this Character card from your trash."
+  },
+  {
+    "code": "OP15-044",
+    "name": "Koala",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 2000,
+    "ability": "[Blocker][On K.O.] Look at 3 cards from the top of your deck; reveal up to 1 {Dressrosa} type Event and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "EB04-049",
+    "name": "Finger Pistol Yellow Lotus",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": null,
+    "ability": "[Main] You may trash 2 cards from the top of your deck: K.O. up to 1 of your opponent's Characters with a base cost of 5 or less.\n[Trigger] Activate this card's [Main] effect."
+  },
+  {
+    "code": "EB04-046",
+    "name": "Doll",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 2,
+    "power": 1000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[Opponent's Turn] All of your {Navy} type Characters gain +2 cost."
+  },
+  {
+    "code": "OP15-099",
+    "name": "Urouge",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 6,
+    "power": 7000,
+    "ability": "[On Play] You may trash 1 {Supernovas} type card from your hand:This Character gains [Rush] during this turn.[Activate: Main] You may turn 1 card from the top of your Life cards face-down: Give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+  },
+  {
+    "code": "OP15-097",
+    "name": "I Find It Embarrassing as a Human Being",
+    "type": "Event",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] If you have 10 or more cards in your trash, up to 1 of your opponent's Characters with a base cost of 5 or less cannot attack until the end of your opponent's next End Phase.\n[Trigger] Activate this card's [Main] effect."
+  },
+  {
+    "code": "OP15-002",
+    "name": "Lucy",
+    "type": "Leader",
+    "color_1": "Blue",
+    "color_2": "Red",
+    "cost": null,
+    "power": 5000,
+    "ability": "[When Attacking]/[On Your Opponent's Attack] You may trash any number of Event or Stage cards from your hand. This Leader gains +1000 power during this battle for every card trashed.[Activate: Main] [Once Per Turn] If you have activated an Event with a base cost of 3 or more during this turn, draw 1 card."
+  },
+  {
+    "code": "OP15-068",
+    "name": "Heavenly Warriors",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 1000,
+    "ability": "If you have 6 or less DON!! cards on your field, this Character gains [Blocker].\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+  },
+  {
+    "code": "OP15-004",
+    "name": "Sea Cat",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[On Play] If your Leader has 0 power or less, give up to 1 of your opponent's Characters -3000 power during this turn."
+  },
+  {
+    "code": "OP15-015",
+    "name": "Higuma",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": 1000,
+    "ability": "[On Play] Give up to 1 of your opponent's rested DON!! cards to 1 of your opponent's Characters. Then, give -1000 power during this turn to up to 1 of your opponent's Characters with a DON!! card given."
+  },
+  {
+    "code": "OP15-112",
+    "name": "Raki",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 4000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On Play] Play up to 1 {Shandian Warrior} type Character card with a cost of 3 or less from your hand."
+  },
+  {
+    "code": "EB04-055",
+    "name": "Bartholomew Kuma",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On K.O.] Play up to 1 {Revolutionary Army} type Character card with a cost of 4 or less from your hand.[Trigger] If your Leader has the {Revolutionary Army} type and you and your opponent have a total of 5 or less Life cards, play this card."
+  },
+  {
+    "code": "OP15-102",
+    "name": "Gan.Fall",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 4000,
+    "ability": "If you have a {Sky Island} type Character with 7000 power or more, give this card in your hand 3 cost.\n[On Play] Rest up to 1 of your opponent's Characters with a cost equal to or less than the number of your opponent's Life cards."
+  },
+  {
+    "code": "OP15-012",
+    "name": "Buggy",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[When Attacking] Give up to 1 rested DON!! card to its owner's Leader or 1 of their Characters.[On K.O.] Draw 1 card."
+  },
+  {
+    "code": "EB04-060",
+    "name": "Gum-Gum Hawk Gatling",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 2,
+    "power": null,
+    "ability": "[Main] You may add 1 card from the top or bottom of your Life cards to your hand: Add up to 1 {Egghead} type Character card from your hand to the top of your Life cards face-up. Then, give up to 1 of your opponent's Characters -1000 power during this turn.[Trigger] Draw 2 cards and trash 1 card from your hand."
+  },
+  {
+    "code": "OP15-070",
+    "name": "Fuza",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "All of your [Shura] cards and this Character gain [Unblockable].(This card cannot be blocked.)[Opponent's Turn] All of your [Shura] cards' base power and this Character's base power become 6000."
+  },
+  {
+    "code": "OP15-058",
+    "name": "Enel",
+    "type": "Leader",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": null,
+    "power": 5000,
+    "ability": "Under the rules of this game, your DON!! deck consists of 6 cards.\n[Activate: Main] [Once Per Turn] If it is your second turn or later, add up to 1 DON!! card from your DON!! deck and set it as active, and add up to 4 additional DON!! cards and rest them. Then, give up to 4 rested DON!! cards to 1 of your Characters."
+  },
+  {
+    "code": "OP15-013",
+    "name": "Pincers",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 2000,
+    "ability": "If your Leader has 0 power or less, give this card in your hand -2 cost.[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+  },
+  {
+    "code": "EB04-045",
+    "name": "Ginny",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[Activate: Main] You may rest this Character: If there are 2 or more Characters with a cost of 8 or more, up to 1 of your {Revolutionary Army} type Leader or Character cards gains +1000 power during this turn."
+  },
+  {
+    "code": "OP15-107",
+    "name": "Tony Tony.Chopper",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "OP15-110",
+    "name": "Braham",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[On K.O.] If your Leader has the {Shandian Warrior} type, add up to 1 card from the top of your deck to the top of your Life cards."
+  },
+  {
+    "code": "OP15-117",
+    "name": "Heso!!",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] Draw 1 card. Then, give up to 1 rested DON!! card to 1 of your {Sky Island} type Leader or Character cards.\n[Trigger] If your Leader has the {Sky Island} type, draw 2 cards."
+  },
+  {
+    "code": "OP15-104",
+    "name": "Conis",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[On Play] If you have less Life cards than your opponent, draw 2 cards and trash 2 cards from your hand.\n[Trigger] Draw 2 cards and trash 1 card from your hand."
+  },
+  {
+    "code": "OP15-082",
+    "name": "Charlotte Lola",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On Play] Trash 3 cards from the top of your deck.\n[On K.O.] Add up to 1 of your Character cards with a cost of 8 or less from your trash to your hand."
+  },
+  {
+    "code": "EB04-057",
+    "name": "Vegapunk",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 2,
+    "power": 0,
+    "ability": "If you have 2 or less Life cards, all of your yellow {Scientist} type Characters cannot be removed from the field by your opponent's effects.[DON!! x1] This Character gains [Blocker]."
+  },
+  {
+    "code": "OP15-001",
+    "name": "Krieg",
+    "type": "Leader",
+    "color_1": "Green",
+    "color_2": "Red",
+    "cost": null,
+    "power": 5000,
+    "ability": "[DON!! x1] [Opponent's Turn] If the only Characters on your field are {East Blue} type Characters, give all of your opponent's Characters -2000 power.[Activate: Main] [Once Per Turn] Rest up to 1 of your opponent's Characters that has 2 or more DON!! cards given."
+  },
+  {
+    "code": "OP15-010",
+    "name": "Nezumi",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 2,
+    "power": 2000,
+    "ability": "[Activate: Main] [Once Per Turn] Give up to 1 rested DON!! card to its owner's Leader or 1 of their Characters."
+  },
+  {
+    "code": "OP15-115",
+    "name": "Impact Dial",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 2,
+    "power": null,
+    "ability": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 4 or less. Then, add 1 card from the top of your Life cards to your hand."
+  },
+  {
+    "code": "OP15-100",
+    "name": "Kamakiri",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[On Play] You may trash this Character and add 1 card from the top of your Life cards to your hand: K.O. up to 1 of your opponent's Characters with a cost of 6 or less."
+  },
+  {
+    "code": "OP15-089",
+    "name": "Franky",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "EB04-042",
+    "name": "Alpha",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] You may trash 3 cards from the top of your deck: Give up to 1 of your opponent's Characters +1 cost during this turn."
+  },
+  {
+    "code": "OP15-091",
+    "name": "Margarita",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[On Play] Place up to 1 card from your opponent's trash at the bottom of the owner's deck."
+  },
+  {
+    "code": "EB04-005",
+    "name": "Trafalgar Law",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 3,
+    "power": 5000,
+    "ability": "This Character cannot attack unless your opponent has 2 or more Characters with a base power of 5000 or more."
+  },
+  {
+    "code": "OP15-005",
+    "name": "Cabaji",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 2,
+    "power": 3000,
+    "ability": "[When Attacking] If your opponent has any DON!! cards given, this Character gains +2000 power during this turn."
+  },
+  {
+    "code": "OP15-030",
+    "name": "Hyouzou",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "OP15-045",
+    "name": "Sai",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)[On Play] You may trash 1 Event from your hand: Draw 2 cards."
+  },
+  {
+    "code": "EB04-009",
+    "name": "It's My Student's Farewell. I Want It to Be Proper.",
+    "type": "Event",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] You may give 1 active DON!! card to 1 of your [Silvers Rayleigh]: Give up to 1 of your opponent's Characters -2000 power during this turn.[Counter] Up to 1 of your Characters or [Silvers Rayleigh] gains +2000 power during this battle."
+  },
+  {
+    "code": "OP15-048",
+    "name": "Chinjao",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On Play] You may trash 1 Event from your hand: Draw 2 cards.[Opponent's Turn] [On K.O.] Your opponent places 1 card from their hand at the bottom of their deck."
+  },
+  {
+    "code": "OP15-029",
+    "name": "Bartholomew Kuma",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On Play] Up to 1 of your opponent's Characters with a cost of 5 or less cannot be rested until the end of your opponent's next End Phase."
+  },
+  {
+    "code": "OP15-064",
+    "name": "Kotori",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[Activate: Main] DON!! 2, You may rest this Character: If you have [Satori] and [Hotori], rest up to 1 of your opponent's Characters with 5000 power or less."
+  },
+  {
+    "code": "OP15-072",
+    "name": "Hotori",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[Activate: Main] DON!! 2, You may rest this Character: If you have [Kotori] and [Satori], give up to 1 of your opponent's Characters 3000 power during this turn."
+  },
+  {
+    "code": "OP15-034",
+    "name": "Yorki",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[Your Turn] [On Play] Up to 1 of your [Brook] cards gains +2000 power during this turn."
+  },
+  {
+    "code": "OP15-033",
+    "name": "Hody Jones",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On Play] Set your {Fish-Man} type Leader as active. Then, add 1 card from the top of your Life cards to your hand."
+  },
+  {
+    "code": "EB04-051",
+    "name": "Emet",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 8,
+    "power": 7000,
+    "ability": "This Character cannot attack unless there is a Character with 12000 base power or more.\n[Trigger] Give all of your opponent's Characters -3000 power during this turn. Then, if you have 0 Life cards, play this card."
+  },
+  {
+    "code": "OP15-018",
+    "name": "Mohji",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 2,
+    "power": 3000,
+    "ability": "[When Attacking] K.O. up to 1 of your opponent's Characters with 3000 power or less with a DON!! card given."
+  },
+  {
+    "code": "OP15-031",
+    "name": "Purinpurin",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 2,
+    "power": 2000,
+    "ability": "[On Play] Select up to 1 of your opponent's rested Characters. If the chosen Character has a cost equal to the number of DON!! cards given to it, K.O. it."
+  },
+  {
+    "code": "OP15-041",
+    "name": "Orlumbus",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[On K.O.] Draw 1 card.[Activate: Main] [Once Per Turn] You may place 1 of your Characters at the bottom of the owner's deck: This Character gains [Rush] during this turn."
+  },
+  {
+    "code": "OP15-039",
+    "name": "Rebecca",
+    "type": "Leader",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": null,
+    "power": 5000,
+    "ability": "This Leader cannot attack.\n[Activate: Main] You may rest this Leader and return 1 of your {Dressrosa} type Characters to the owner's hand: Play up to 1 {Dressrosa} type Character card with a cost of 3 from your hand."
+  },
+  {
+    "code": "OP15-073",
+    "name": "Yama",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Play up to 1 [Heavenly Warriors] with a cost of 1 or up to 1 {Vassals} type Character card with a cost of 1 from your hand."
+  },
+  {
+    "code": "OP15-049",
+    "name": "Hajrudin",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "OP13-037",
+    "name": "Roronoa Zoro",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 4,
+    "power": 5000,
+    "ability": "[On Play] If your Leader has the {FILM} or {Straw Hat Crew} type, set up to 2 of your DON!! cards as active.[End of Your Turn] Set this Character as active."
+  },
+  {
+    "code": "OP15-016",
+    "name": "Fullbody",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "OP15-059",
+    "name": "Amazon",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 3,
+    "power": 0,
+    "ability": "[On Your Opponent's Attack] You may rest this Character: Your opponent may return 1 of their active DON!! cards to their DON!! deck. If they do not, give up to 1 of your opponent's Leader or Character cards 2000 power during this turn."
+  },
+  {
+    "code": "OP15-106",
+    "name": "Octoballoon",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 2,
+    "power": 0,
+    "ability": "[Trigger] Draw 1 card. Then, play up to 1 yellow Character or Stage card with a cost of 2 or less from your hand."
+  },
+  {
+    "code": "OP15-093",
+    "name": "The Risky Brothers",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[Activate: Main] You may trash this Character: If you have 15 or more cards in your trash, up to 1 of your [Monkey.D.Luffy] Characters gains [Rush: Character] and the \"Slash\" attribute during this turn."
+  },
+  {
+    "code": "OP15-065",
+    "name": "Goro",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 3,
+    "power": 0,
+    "ability": "[On Play] Reveal 1 card from the top of your deck. If the revealed card has a cost of 2 or less, add up to 1 DON!! card from your DON!! deck and rest it."
+  },
+  {
+    "code": "OP15-103",
+    "name": "Genbo",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 3,
+    "power": 4000,
+    "ability": "[Trigger] Draw 1 card. Then, if you have 2 or less Life cards, play this card."
+  },
+  {
+    "code": "OP15-043",
+    "name": "Kelly Funk",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 3000,
+    "ability": "[On Play] Play up to 1 [Bobby Funk] from your hand."
+  },
+  {
+    "code": "OP15-050",
+    "name": "Bobby Funk",
+    "type": "Character",
+    "color_1": "Blue",
+    "color_2": null,
+    "cost": 3,
+    "power": 3000,
+    "ability": "If you have [Kelly Funk], this Character gains +3000 power."
+  },
+  {
+    "code": "OP15-062",
+    "name": "Captain Seamars",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": null
+  },
+  {
+    "code": "EB04-010",
+    "name": "Lulucia Kingdom",
+    "type": "Stage",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 7,
+    "power": null,
+    "ability": "[Opponent's Turn] All of your Characters with a base cost of 1 gain +5000 power.[On Play] Set the power of up to 1 of your opponent's Characters to 0 during this turn."
+  },
+  {
+    "code": "EB04-006",
+    "name": "Moda",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[On Play] Look at 7 cards from the top of your deck; reveal up to 1 [Lulucia Kingdom] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "OP15-022",
+    "name": "Brook",
+    "type": "Leader",
+    "color_1": "Green",
+    "color_2": "Black",
+    "cost": null,
+    "power": 5000,
+    "ability": "Under the rules of this game, you do not lose when your deck has 0 cards. You lose at the end of the turn in which your deck becomes 0 cards. [Activate: Main] [Once Per Turn] Trash 4 cards from the top of your deck. Then, if your deck has 0 cards, set up to 1 of your Characters as active."
+  },
+  {
+    "code": "OP15-011",
+    "name": "Pearl",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 4,
+    "power": 4000,
+    "ability": "[Opponent's Turn] If your Leader has the {East Blue} type, this Character gains [Blocker] and +2000 power. [On K.O.] If your Leader has the {East Blue} type, K.O. up to 1 of your opponent's Characters with 6000 base power or less."
+  },
+  {
+    "code": "OP15-017",
+    "name": "Morgan",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 5,
+    "power": 6000,
+    "ability": "[Activate: Main] [Once Per Turn] You may give 1 of your opponent's rested DON!! cards to 1 of your opponent's Characters: Give up to 1 rested DON!! card to its owner's Leader or 1 of their Characters."
+  },
+  {
+    "code": "EB04-004",
+    "name": "Zeff",
+    "type": "Character",
+    "color_1": "Red",
+    "color_2": null,
+    "cost": 7,
+    "power": 8000,
+    "ability": "[When Attacking] Your Leader's base power becomes 7000 until the end of your opponent's next End Phase."
+  },
+  {
+    "code": "OP15-037",
+    "name": "The Outcome Will Tell Us Who's Strong and Who's Weak",
+    "type": "Event",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": null,
+    "ability": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 {East Blue} type card other than [The Outcome Will Tell Us Who's Strong and Who's Weak] and add it to your hand. Then, place the rest at the bottom of your deck in any order. [Trigger] Draw 1 card."
+  },
+  {
+    "code": "OP15-028",
+    "name": "Meowban Brothers",
+    "type": "Character",
+    "color_1": "Green",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "[On Play] If your Leader has the {East Blue} type, give up to 1 DON!! card from your opponent's cost area to 1 of your opponent's Characters."
+  },
+  {
+    "code": "OP15-074",
+    "name": "Varie",
+    "type": "Event",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 0,
+    "power": null,
+    "ability": "[Main] DON!! 1: If your Leader is [Enel], draw 1 card. Then, up to 1 of your Characters gains +2 cost until the end of your opponent's next End Phase. [Counter] Up to 1 of your [Enel] cards gains +2000 power during this battle."
+  },
+  {
+    "code": "OP15-069",
+    "name": "Nola",
+    "type": "Character",
+    "color_1": "Purple",
+    "color_2": null,
+    "cost": 1,
+    "power": 2000,
+    "ability": "If your Character with 7000 base power or less would be removed from the field by your opponent's effect, you may return 1 DON!! card from your field to your DON!! deck instead."
+  },
+  {
+    "code": "OP15-083",
+    "name": "Spoil",
+    "type": "Character",
+    "color_1": "Black",
+    "color_2": null,
+    "cost": 1,
+    "power": 0,
+    "ability": "[On Play] Trash 3 cards from the top of your deck. [Activate: Main] You may trash this Character: If you have 15 or more cards in your trash, give up to 1 rested DON!! card to 1 of your Leader or Character cards."
+  },
+  {
+    "code": "OP15-101",
+    "name": "Kalgara",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 3,
+    "power": 5000,
+    "ability": "[On Play] You may trash 1 card from your hand: Look at 5 cards from the top of your deck; reveal up to a total of 2 [Mont Blanc Noland] or {Shandian Warrior} type cards and add them to your hand. Then, place the rest at the bottom of your deck in any order."
+  },
+  {
+    "code": "EB04-052",
+    "name": "Sanji",
+    "type": "Character",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 4,
+    "power": 4000,
+    "ability": "[When Attacking] This Character's base power becomes the same as your opponent's Leader during this turn. [On K.O.] If you have 2 or less Life cards, play up to 1 yellow Character card with 6000 power or less from your hand."
+  },
+  {
+    "code": "EB04-059",
+    "name": "Black Rope Dragon Twiste",
+    "type": "Event",
+    "color_1": "Yellow",
+    "color_2": null,
+    "cost": 6,
+    "power": null,
+    "ability": "[Main] You may turn 1 card from the top of your Life cards face-up: If you have less Characters than your opponent, K.O. up to 1 of your opponent's Characters with a cost of 6 or less and up to 1 of your opponent's Characters with a cost of 5 or less. [Trigger] Draw 2 cards and trash 1 card from your hand."
+  },
+  {
+    "code": "EB04-001",
+    "name": "Jewelry Bonney",
+    "type": "Leader",
+    "color_1": "Red",
+    "color_2": "Yellow",
+    "cost": null,
+    "power": 5000,
+    "ability": "[Opponent's Turn] If you have 1 or less Life cards, this Leader gains +2000 power. [Activate: Main] [Once Per Turn] Give up to 1 of your opponent's Characters -1000 power during this turn. Then, if you have 2 or more Life cards, you may add 1 card from the top of your Life cards to your hand."
+  }
+]
